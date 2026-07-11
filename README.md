@@ -141,9 +141,9 @@ Store them inside the `screenshots/` folder.
 
 B.Tech in Data Science
 
-LinkedIn: https://www.linkedin.com/in/your-linkedin
+LinkedIn:[ https://www.linkedin.com/in/your-linkedin](https://www.linkedin.com/in/saurov-mitro-ds-in37/)
 
-GitHub: https://github.com/your-username
+GitHub:[ https://github.com/your-username](https://github.com/Saurovmitro77)
 
 ---
 
